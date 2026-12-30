@@ -1,0 +1,26 @@
+{
+  "name": "pv-solutions-pwa",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PV Solutions Business Manager - installable PWA for quotations & GST invoices. Local-first (IndexedDB) with Google Sheets sync in your Drive.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node test/logic.test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.468.0",
+    "idb": "^8.0.0",
+    "jspdf": "^2.5.2",
+    "html2canvas": "^1.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
